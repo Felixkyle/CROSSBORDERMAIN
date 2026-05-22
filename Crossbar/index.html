@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrossBorder Marketing</title>
+
+  <!-- Original styles — untouched -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mobile-fixes.css" />
+
+  <!-- All cinematic styles — one file -->
+  <link rel="stylesheet" href="cbm-styles.css" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cbm-cursor" id="cbmCursor"></div>
+  <div class="cbm-cursor-trail" id="cbmCursorTrail"></div>
+
+  <!-- Scroll progress bar -->
+  <div class="cbm-scroll-progress" id="cbmScrollProgress"></div>
+
+  <!-- Mobile nav overlay -->
+  <div class="cbm-nav-overlay" id="cbmNavOverlay" aria-hidden="true"></div>
+
+  <!-- Mobile nav drawer -->
+  <nav class="cbm-mobile-nav" id="cbmMobileNav" aria-label="Mobile navigation">
+    <div class="cbm-mobile-nav-header">
+      <span class="cbm-mobile-logo">CrossBorder</span>
+      <button class="cbm-mobile-nav-close" id="cbmNavClose" aria-label="Close menu">&#x2715;</button>
+    </div>
+    <div class="cbm-mobile-nav-links">
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="cbm-mobile-nav-cta">
+      <a href="#get-started">Get Started <span>→</span></a>
+    </div>
+  </nav>
+
+  <!-- ========================= -->
+  <!-- HERO                      -->
+  <!-- ========================= -->
+  <section class="cbm-hero">
+    <canvas id="cbmGlobeCanvas"></canvas>
+    <div class="cbm-signal-streaks">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <header class="cbm-header" id="cbmHeader">
+      <div class="cbm-logo cbm-reveal" data-delay="0">
+        <h1>CrossBorder</h1>
+        <p>MARKETING</p>
+      </div>
+      <nav class="cbm-nav">
+        <a href="about.html" class="cbm-reveal" data-delay="1">About Us</a>
+        <a href="services.html" class="cbm-reveal" data-delay="2">Services</a>
+        <a href="portfolio.html" class="cbm-reveal" data-delay="3">Portfolio</a>
+        <a href="contact.html" class="cbm-reveal" data-delay="4">Contact Us</a>
+      </nav>
+      <a href="#get-started" class="cbm-btn cbm-reveal" data-delay="5">
+        Get Started <span>→</span>
+      </a>
+      <button class="cbm-hamburger" id="cbmHamburger" aria-label="Open menu"
+        aria-expanded="false" aria-controls="cbmMobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <div class="cbm-hero-content">
+      <div class="cbm-hero-eyebrow cbm-reveal" data-delay="3">
+        <span class="cbm-eyebrow-dot"></span>
+        Global Marketing Growth partner
+        <span class="cbm-eyebrow-dot"></span>
+      </div>
+      <h2 class="cbm-reveal" data-delay="4">
+        Let's build what<br/>
+        moves your business<br/>
+        <em>Forward</em>
+      </h2>
+      <p class="cbm-reveal" data-delay="5">
+        We accelerate growth for ambitious brands by designing marketing systems that
+        connect culture, strategy, and execution into one clear path to results.
+      </p>
+      <div class="cbm-socials cbm-reveal" data-delay="6">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+      <div class="cbm-scroll-hint cbm-reveal" data-delay="8">
+        <span class="cbm-scroll-line"></span>
+        <span class="cbm-scroll-label">Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= -->
+  <!-- SERVICES                  -->
+  <!-- ========================= -->
+  <section class="cbm-services-section" id="services">
+
+    <!-- Original image strip — kept intact so script.js works -->
+    <div class="cbm-image-strip" id="cbmImageStrip">
+      <div class="cbm-image-track" id="cbmImageTrack">
+        <div class="cbm-strip-image" style="background-image:url('images/slide\ one.png')"></div>
+        <div class="cbm-strip-image" style="background-image:url('images/cbm 04.jpg')"></div>
+        <div class="cbm-strip-image" style="background-image:url('images/cbm 07.jpg')"></div>
+        <div class="cbm-strip-image" style="background-image:url('images/cbm 11.jpg')"></div>
+        <div class="cbm-strip-image" style="background-image:url('images/cbm 12.jpg')"></div>
+        <div class="cbm-strip-image" style="background-image:url('images/cmb 08.jpg')"></div>
+        <div class="cbm-strip-image" style="background-image:url('images/cmb 01.jpeg')"></div>
+      </div>
+    </div>
+
+    <div class="cbm-services-intro">
+      <div class="cbm-section-label cbm-scroll-reveal">Our Services</div>
+      <h2 class="cbm-scroll-reveal">
+        What we<br/><span class="cbm-gradient-text">do best</span>
+      </h2>
+      <p class="cbm-scroll-reveal">
+        We are a top digital marketing agency that offer a full range of services to help
+        clients improve their search engine rankings, drive more traffic to their websites,
+        and record higher revenue.
+      </p>
+    </div>
+
+    <div class="cbm-bento-grid">
+      <article class="cbm-bento-card cbm-bento-hero cbm-scroll-reveal cbm-3d-card" data-stagger="0">
+        <div class="cbm-bento-img cbm-service-image-one"></div>
+        <div class="cbm-bento-overlay"></div>
+        <div class="cbm-bento-content">
+          <span class="cbm-bento-number">01</span>
+          <div class="cbm-bento-text">
+            <h3>Digital<br/>Marketing</h3>
+            <p>Attention is easy. Retention is not. We help you earn both.</p>
+            <a href="services.html" class="cbm-bento-link">Explore <span class="cbm-bento-arrow">→</span></a>
+          </div>
+        </div>
+        <div class="cbm-card-shine"></div>
+      </article>
+
+      <div class="cbm-bento-stack">
+        <article class="cbm-bento-card cbm-bento-sm cbm-scroll-reveal cbm-3d-card" data-stagger="1">
+          <div class="cbm-bento-img cbm-service-image-two"></div>
+          <div class="cbm-bento-overlay"></div>
+          <div class="cbm-bento-content">
+            <span class="cbm-bento-number">02</span>
+            <div class="cbm-bento-text">
+              <h3>Campaign<br/>Development</h3>
+              <p>We don't just launch campaigns. We build momentum.</p>
+              <a href="services.html" class="cbm-bento-link">Explore <span class="cbm-bento-arrow">→</span></a>
+            </div>
+          </div>
+          <div class="cbm-card-shine"></div>
+        </article>
+
+        <article class="cbm-bento-card cbm-bento-sm cbm-scroll-reveal cbm-3d-card" data-stagger="2">
+          <div class="cbm-bento-img cbm-service-image-three"></div>
+          <div class="cbm-bento-overlay"></div>
+          <div class="cbm-bento-content">
+            <span class="cbm-bento-number">03</span>
+            <div class="cbm-bento-text">
+              <h3>Content<br/>Production</h3>
+              <p>Content people don't skip. Stories that feel lived in.</p>
+              <a href="services.html" class="cbm-bento-link">Explore <span class="cbm-bento-arrow">→</span></a>
+            </div>
+          </div>
+          <div class="cbm-card-shine"></div>
+        </article>
+
+        <article class="cbm-bento-card cbm-bento-sm cbm-scroll-reveal cbm-3d-card" data-stagger="3">
+          <div class="cbm-bento-img cbm-service-image-four"></div>
+          <div class="cbm-bento-overlay"></div>
+          <div class="cbm-bento-content">
+            <span class="cbm-bento-number">04</span>
+            <div class="cbm-bento-text">
+              <h3>Brand<br/>Strategy</h3>
+              <p>Built with you, not for you. Clarity in the noise.</p>
+              <a href="services.html" class="cbm-bento-link">Explore <span class="cbm-bento-arrow">→</span></a>
+            </div>
+          </div>
+          <div class="cbm-card-shine"></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="cbm-services-button-wrap cbm-scroll-reveal">
+      <a href="services.html" class="cbm-services-btn">See all services <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- ========================= -->
+  <!-- BRANDS                    -->
+  <!-- ========================= -->
+  <section class="cbm-brands-section" id="portfolio">
+    <canvas id="cbmBrandsCanvas"></canvas>
+    <div class="cbm-brands-inner">
+      <div class="cbm-brands-heading">
+        <div class="cbm-section-label cbm-scroll-reveal">Portfolio</div>
+        <h2 class="cbm-scroll-reveal">Brands we've<br/>built with</h2>
+        <p class="cbm-scroll-reveal">Real partnerships. Real outcomes. No surface-level work.</p>
+      </div>
+      <!-- Marquee injected by cbm-scripts.js -->
+    </div>
+  </section>
+
+  <!-- ========================= -->
+  <!-- FOOTER                    -->
+  <!-- ========================= -->
+  <footer class="cbm-footer" id="contact">
+    <div class="cbm-footer-cta">
+      <h2 class="cbm-scroll-reveal">LET'S BUILD <br> TOGETHER</h2>
+      <div class="cbm-footer-connector" aria-hidden="true">
+        <span class="cbm-connector-line"></span>
+        <span class="cbm-connector-node node-one"></span>
+        <span class="cbm-connector-node node-two"></span>
+        <span class="cbm-connector-node node-three"></span>
+        <span class="cbm-connector-pulse"></span>
+      </div>
+      <a href="partnership.html" class="cbm-footer-btn cbm-scroll-reveal">START A PARTNERSHIP</a>
+    </div>
+    <div class="cbm-footer-main">
+      <div class="cbm-footer-map"></div>
+      <div class="cbm-footer-brand">
+        <div class="cbm-footer-logo">
+          <h3>CrossBorder</h3>
+          <p>MARKETING</p>
+        </div>
+        <p class="cbm-footer-text">
+          We accelerate growth for ambitious brands by designing marketing systems
+          that connect culture, strategy, and execution into one clear path to results.
+        </p>
+        <a href="mailto:Hello.crossborder@gmail.com" class="cbm-footer-contact">Hello.crossborder@gmail.com</a>
+        <a href="tel:+2348099231923" class="cbm-footer-contact">+234 809 923 1923</a>
+      </div>
+      <div class="cbm-footer-links">
+        <div class="cbm-footer-link-group">
+          <a href="#">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="cbm-footer-link-group">
+          <a href="#">LinkedIn</a>
+          <a href="#">Youtube</a>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Original globe + reel script -->
+  <script src="script.js"></script>
+
+  <!-- Mobile nav -->
+  <script>
+  (function () {
+    const hamburger = document.getElementById('cbmHamburger');
+    const mobileNav = document.getElementById('cbmMobileNav');
+    const overlay   = document.getElementById('cbmNavOverlay');
+    const closeBtn  = document.getElementById('cbmNavClose');
+    function openMenu()  { mobileNav.classList.add('is-open'); overlay.classList.add('is-open'); hamburger.classList.add('is-open'); hamburger.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+    function closeMenu() { mobileNav.classList.remove('is-open'); overlay.classList.remove('is-open'); hamburger.classList.remove('is-open'); hamburger.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+    hamburger.addEventListener('click', openMenu);
+    closeBtn.addEventListener('click', closeMenu);
+    overlay.addEventListener('click', closeMenu);
+    document.addEventListener('keydown', e => { if (e.key==='Escape') closeMenu(); });
+    mobileNav.querySelectorAll('a').forEach(l => l.addEventListener('click', closeMenu));
+  })();
+  </script>
+
+</body>
+</html>

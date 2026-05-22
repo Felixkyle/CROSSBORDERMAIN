@@ -1,0 +1,429 @@
+/* ============================================ */
+/* SERVICES PAGE — MOBILE OVERRIDES             */
+/* Loaded after services.css + mobile-fixes.css */
+/* ============================================ */
+
+/* ============================= */
+/* HEADER: hamburger on, nav+btn off */
+/* ============================= */
+
+@media (max-width: 1024px) {
+  .cbm-services-header {
+    min-height: auto;
+    padding: 22px 5%;
+    align-items: center;
+  }
+
+  .cbm-services-header .cbm-nav {
+    display: none;
+  }
+
+  /* Hide desktop Get Started — lives in drawer */
+  .cbm-services-header .cbm-btn {
+    display: none;
+  }
+
+  /* Show hamburger */
+  .cbm-services-header .cbm-hamburger {
+    display: flex;
+  }
+}
+
+/* ============================= */
+/* HERO SECTION                  */
+/* ============================= */
+
+@media (max-width: 1024px) {
+  /* Hero content: stack vertically, not side by side */
+  .cbm-services-hero-content {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 0 5% 52px;
+    align-items: start;
+  }
+
+  .cbm-details-btn {
+    width: fit-content;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Logo */
+  .cbm-logo h1 {
+    font-size: clamp(20px, 6vw, 26px);
+  }
+
+  .cbm-logo p {
+    font-size: 9px;
+    letter-spacing: 0.42em;
+    padding-left: 10px;
+    margin-top: 5px;
+  }
+
+  /* Play button — much smaller on mobile */
+  .cbm-play-button {
+    width: 80px;
+    height: 80px;
+  }
+
+  .cbm-play-button::before {
+    inset: -10px;
+  }
+
+  .cbm-play-button span {
+    border-top-width: 18px;
+    border-bottom-width: 18px;
+    border-left-width: 26px;
+  }
+
+  /* Hero copy */
+  .cbm-services-hero-content {
+    padding: 0 4% 40px;
+    gap: 22px;
+  }
+
+  .cbm-kicker {
+    font-size: 12px;
+    letter-spacing: 0.13em;
+    margin-bottom: 14px;
+  }
+
+  .cbm-kicker::before {
+    width: 24px;
+  }
+
+  .cbm-services-copy h2 {
+    font-size: clamp(32px, 8vw, 46px);
+    letter-spacing: -0.05em;
+    margin-bottom: 16px;
+  }
+
+  .cbm-services-copy p {
+    font-size: clamp(18px, 4.5vw, 24px);
+    line-height: 1.3;
+    letter-spacing: -0.03em;
+  }
+
+  /* "See more details" button */
+  .cbm-details-btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 56px;
+    padding: 14px 22px;
+    font-size: 15px;
+    gap: 18px;
+  }
+
+  .cbm-details-btn span {
+    font-size: 22px;
+  }
+}
+
+/* ============================= */
+/* GROWTH SYSTEM SECTION         */
+/* ============================= */
+
+@media (max-width: 980px) {
+  .cbm-growth-system {
+    padding: 72px 5% 80px;
+  }
+
+  .cbm-growth-header {
+    margin-bottom: 52px;
+    text-align: left;
+  }
+
+  .cbm-growth-header h2 {
+    font-size: clamp(36px, 6vw, 58px);
+    letter-spacing: -0.055em;
+  }
+
+  .cbm-growth-header p {
+    font-size: clamp(18px, 2.5vw, 24px);
+    margin: 0;
+    font-weight: 500;
+  }
+
+  /* Stack rows to single column */
+  .cbm-growth-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 32px 0;
+    margin: 0 0;
+  }
+
+  .cbm-growth-copy {
+    max-width: 100%;
+    padding: 0;
+    transform: none;
+  }
+
+  .cbm-growth-row:hover .cbm-growth-copy {
+    transform: none;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .cbm-growth-title {
+    transform: none;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .cbm-growth-system {
+    padding: 60px 4% 68px;
+  }
+
+  .cbm-growth-header {
+    margin-bottom: 40px;
+  }
+
+  .cbm-growth-header h2 {
+    font-size: clamp(28px, 7.5vw, 40px);
+    margin-bottom: 16px;
+    letter-spacing: -0.04em;
+  }
+
+  .cbm-growth-header p {
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+    color: rgba(17, 17, 17, 0.58);
+  }
+
+  .cbm-growth-row {
+    padding: 26px 0;
+    gap: 12px;
+    margin: 0;
+  }
+
+  .cbm-growth-title {
+    gap: 14px;
+  }
+
+  .cbm-growth-title span {
+    font-size: 22px;
+    min-width: 22px;
+  }
+
+  .cbm-growth-title h3 {
+    font-size: clamp(24px, 6vw, 32px);
+    letter-spacing: -0.04em;
+  }
+
+  .cbm-growth-copy h4 {
+    font-size: clamp(17px, 4vw, 22px);
+    letter-spacing: -0.03em;
+    margin-bottom: 8px;
+  }
+
+  .cbm-growth-copy p {
+    font-size: 15px;
+    line-height: 1.55;
+    font-weight: 400;
+    color: rgba(17, 17, 17, 0.65);
+  }
+
+  /* Hide decorative elements that waste space on mobile */
+  .cbm-growth-light,
+  .cbm-system-orb {
+    display: none;
+  }
+
+  #cbmGrowthBlueprint {
+    opacity: 0.25;
+  }
+
+  .cbm-growth-system::after {
+    display: none;
+  }
+}
+
+/* ============================= */
+/* FOOTER CTA — centered + sized */
+/* ============================= */
+
+@media (max-width: 1024px) {
+  .cbm-footer-cta {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding: 52px 5%;
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+  }
+
+  .cbm-footer-cta h2 {
+    text-align: center;
+  }
+
+  .cbm-footer-connector {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  /* Button: centered, proportionate, no overflow */
+  .cbm-footer-btn {
+    justify-self: center;
+    min-width: 0;
+    width: auto;
+    max-width: 340px;
+    min-height: 68px;
+    padding: 18px 36px;
+    font-size: 17px;
+  }
+
+  /* Footer main: single column */
+  .cbm-footer-main {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 48px 5% 44px;
+  }
+
+  /* Footer links: side by side (two columns) */
+  .cbm-footer-links {
+    justify-content: start;
+    padding-top: 0;
+    grid-template-columns: repeat(2, max-content);
+    gap: 48px;
+  }
+}
+
+@media (max-width: 640px) {
+  .cbm-footer-cta {
+    padding: 40px 4%;
+    gap: 20px;
+  }
+
+  .cbm-footer-cta h2 {
+    font-size: clamp(32px, 9vw, 46px);
+  }
+
+  .cbm-footer-connector {
+    height: 68px;
+    max-width: 280px;
+  }
+
+  /* Button: compact on small phones */
+  .cbm-footer-btn {
+    max-width: 250px;
+    min-height: 56px;
+    padding: 14px 26px;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+  }
+
+  .cbm-footer-main {
+    padding: 38px 4% 40px;
+    gap: 24px;
+  }
+
+  .cbm-footer-logo {
+    margin-bottom: 24px;
+  }
+
+  .cbm-footer-logo h3 {
+    font-size: clamp(26px, 8vw, 38px);
+  }
+
+  .cbm-footer-logo p {
+    padding-left: 16px;
+    font-size: 10px;
+    letter-spacing: 0.44em;
+  }
+
+  .cbm-footer-text,
+  .cbm-footer-contact {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .cbm-footer-contact {
+    margin-top: 14px;
+    word-break: break-all;
+  }
+
+  /* Footer links: keep side by side on mobile too */
+  .cbm-footer-links {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding-top: 0;
+    justify-content: start;
+  }
+
+  .cbm-footer-link-group {
+    gap: 14px;
+  }
+
+  .cbm-footer-link-group a {
+    font-size: 15px;
+  }
+}
+
+/* ============================= */
+/* VERY SMALL (max-width: 380px) */
+/* ============================= */
+
+@media (max-width: 380px) {
+  .cbm-logo h1 {
+    font-size: 18px;
+  }
+
+  .cbm-play-button {
+    width: 64px;
+    height: 64px;
+  }
+
+  .cbm-play-button span {
+    border-top-width: 14px;
+    border-bottom-width: 14px;
+    border-left-width: 20px;
+  }
+
+  .cbm-services-copy h2 {
+    font-size: 28px;
+  }
+
+  .cbm-services-copy p {
+    font-size: 16px;
+  }
+
+  .cbm-growth-title h3 {
+    font-size: 22px;
+  }
+
+  .cbm-growth-copy h4 {
+    font-size: 16px;
+  }
+
+  .cbm-footer-btn {
+    max-width: 100%;
+    font-size: 13px;
+    padding: 13px 18px;
+  }
+
+  .cbm-footer-links {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ============================= */
+/* REDUCED MOTION                */
+/* ============================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .cbm-services-video,
+  .cbm-play-button,
+  .cbm-play-button::before,
+  .cbm-services-copy,
+  .cbm-details-btn,
+  .cbm-growth-row,
+  .cbm-growth-header {
+    animation: none;
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+}

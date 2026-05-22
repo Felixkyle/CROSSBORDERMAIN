@@ -1,0 +1,177 @@
+/* ============================= */
+/* FIX V3: HEADER + LAYOUT       */
+/* ============================= */
+
+/* ── HEADER: taller, content fills the dark bar ── */
+.cbm-portfolio-header {
+  min-height: 110px;
+  padding: 28px 7.2%;
+  align-items: center;        /* vertically center everything */
+}
+
+.cbm-logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cbm-logo h1 {
+  font-size: clamp(36px, 3.2vw, 52px);
+}
+
+.cbm-logo p {
+  margin-top: 6px;
+  font-size: 11px;
+}
+
+/* Nav links — bigger, vertically centered */
+.cbm-nav {
+  padding-top: 0;              /* remove the offset that was pushing them up */
+  align-items: center;
+  gap: clamp(28px, 3vw, 52px);
+}
+
+.cbm-nav a {
+  font-size: clamp(15px, 1.3vw, 20px);
+  padding: 6px 0;
+}
+
+/* Get Started button — bigger */
+.cbm-btn {
+  margin-top: 0;               /* remove offset */
+  padding: 16px 32px;
+  font-size: clamp(14px, 1.1vw, 17px);
+  gap: 20px;
+}
+
+.cbm-btn span {
+  font-size: 26px;
+}
+
+/* ============================= */
+/* FIX: EQUAL HEIGHT COLUMNS     */
+/* ============================= */
+
+.cbm-work-left {
+  position: sticky;
+  top: 24px;
+}
+
+.cbm-work-inner {
+  align-items: start;
+  grid-template-columns: 1fr 1fr;   /* true 50/50 split */
+  gap: 60px;
+}
+
+/* ── Card: sized to roughly match 5 compact items ── */
+.cbm-showcase-stage {
+  min-height: unset;
+}
+
+.cbm-browser-card {
+  height: auto;
+  min-height: unset;
+  width: 100%;
+}
+
+.cbm-browser-screen {
+  height: 360px;
+}
+
+/* ── Project items: compact so all 5 fit ── */
+.cbm-project-item {
+  padding: 16px 0 18px;
+}
+
+.cbm-project-heading {
+  margin-bottom: 0;
+  grid-template-columns: 20px 1fr;
+  gap: 8px;
+  align-items: center;
+}
+
+.cbm-project-heading span {
+  font-size: 20px;
+}
+
+.cbm-project-heading h3 {
+  font-size: clamp(14px, 1.2vw, 19px);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+/* Description hidden by default, expands on hover */
+.cbm-project-item p,
+.cbm-project-body {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  margin: 0;
+  padding-top: 0;
+  transition:
+    max-height 0.38s cubic-bezier(0.16,1,0.3,1),
+    opacity 0.28s ease;
+}
+
+.cbm-project-item.is-active p,
+.cbm-project-item.is-open p,
+.cbm-project-item.is-active .cbm-project-body,
+.cbm-project-item.is-open .cbm-project-body {
+  max-height: 100px;
+  opacity: 1;
+}
+
+.cbm-project-body-inner p,
+.cbm-project-item > p {
+  font-size: clamp(12px, 0.9vw, 14px);
+  line-height: 1.5;
+  padding-left: 28px;
+  padding-top: 6px;
+  color: rgba(255,255,255,0.52);
+}
+
+.cbm-project-chevron {
+  font-size: 14px;
+}
+
+.cbm-ig-hint {
+  font-size: 11px;
+  margin-top: 6px;
+  padding-left: 28px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1100px) {
+  .cbm-portfolio-header {
+    min-height: 90px;
+    padding: 22px 6%;
+  }
+  .cbm-work-inner {
+    grid-template-columns: 1fr;
+  }
+  .cbm-work-left {
+    position: relative;
+    top: auto;
+  }
+  .cbm-browser-screen { height: 300px; }
+  .cbm-project-heading h3 { font-size: clamp(16px, 2.5vw, 24px); }
+}
+
+@media (max-width: 640px) {
+  .cbm-portfolio-header {
+    min-height: 70px;
+    padding: 18px 22px;
+    align-items: center;
+  }
+  .cbm-nav { display: none; }
+  .cbm-btn {
+    padding: 12px 16px;
+    font-size: 13px;
+    gap: 12px;
+  }
+  .cbm-btn span { font-size: 20px; }
+  .cbm-browser-screen { height: 240px; }
+  .cbm-project-heading h3 { font-size: 16px; }
+  .cbm-project-item { padding: 12px 0 14px; }
+}

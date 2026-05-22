@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Portfolio | CrossBorder Marketing</title>
+
+  <link rel="stylesheet" href="portfolio.css" />
+  <link rel="stylesheet" href="cbm-mobile-patch.css">
+</head>
+
+<body>
+  <main class="cbm-portfolio-page">
+    <!-- ============================= -->
+    <!-- HEADER -->
+    <!-- ============================= -->
+    <header class="cbm-portfolio-header">
+      <a href="index.html" class="cbm-logo">
+        <h1>CrossBorder</h1>
+        <p>MARKETING</p>
+      </a>
+
+      <nav class="cbm-nav">
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html" class="active">Portfolio</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <a href="mailto:Hello.crossborder@gmail.com" class="cbm-btn">
+        Get Started
+        <span>→</span>
+      </a>
+    </header>
+
+    <!-- ============================= -->
+    <!-- PORTFOLIO 3D SHOWCASE -->
+    <!-- ============================= -->
+    <section class="cbm-work-section">
+      <canvas id="cbmPortfolioCanvas"></canvas>
+
+      <div class="cbm-portfolio-bg-elements" aria-hidden="true">
+        <span class="cbm-bg-chip chip-one">Case Study</span>
+        <span class="cbm-bg-chip chip-two">Campaign</span>
+        <span class="cbm-bg-chip chip-three">Culture Sync</span>
+
+        <div class="cbm-bg-frame frame-one">
+          <i></i>
+          <i></i>
+          <i></i>
+        </div>
+
+        <div class="cbm-bg-frame frame-two">
+          <i></i>
+          <i></i>
+          <i></i>
+        </div>
+
+        <div class="cbm-bg-stat stat-one">
+          <strong>+42%</strong>
+          <small>engagement</small>
+        </div>
+
+        <div class="cbm-bg-stat stat-two">
+          <strong>05</strong>
+          <small>projects</small>
+        </div>
+
+        <span class="cbm-bg-line line-one"></span>
+        <span class="cbm-bg-line line-two"></span>
+      </div>
+
+      <div class="cbm-work-orb" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="cbm-work-inner">
+        <div class="cbm-work-left">
+          <div class="cbm-work-intro">
+            <span class="cbm-work-kicker">Selected work</span>
+
+            <h2>Our work...</h2>
+
+            <p>
+              Our portfolio reflects one thing: The ability to take brands from
+              visibility to relevance to real-world impact.
+            </p>
+          </div>
+
+          <div class="cbm-showcase-stage">
+            <div class="cbm-stage-glow"></div>
+            <div class="cbm-stage-shadow"></div>
+
+            <div class="cbm-browser-card" id="cbmFeaturedFrame">
+              <div class="cbm-browser-topbar">
+                <div class="cbm-browser-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <p>CrossBorder Case Study</p>
+              </div>
+
+              <div class="cbm-browser-screen">
+                <img id="cbmFeaturedImage" src="images/bimpe.png" alt="Life in Motion with Bimpe project" />
+
+                <div class="cbm-screen-overlay"></div>
+                <div class="cbm-screen-shine"></div>
+
+                <div class="cbm-screen-floating-tag tag-one">
+                  <span></span>
+                  Culture Sync
+                </div>
+
+                <div class="cbm-screen-floating-tag tag-two">
+                  <span></span>
+                  Growth Story
+                </div>
+              </div>
+
+              <div class="cbm-browser-caption">
+                <span>Featured case</span>
+                <strong id="cbmFeaturedTitle">Life in Motion with Bimpe</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cbm-work-right">
+          <a href="https://www.instagram.com/reel/DSZ5yXiE_OR/?igsh=M3ZiYzFzMm4zN3lk" target="_blank"
+            rel="noopener noreferrer" class="project-link">
+            <article class="cbm-project-item is-active" data-project data-title="Life in Motion with Bimpe"
+              data-image="/images/Bimpe.png">
+              <div class="cbm-project-heading">
+                <span>›</span>
+                <h3>Life in Motion with Bimpe</h3>
+              </div>
+
+              <p>
+                We created a lifestyle-driven content series designed to feel native
+                to everyday life, not like advertising. This became the first chapter
+                of our Culture Sync approach.
+              </p>
+            </article>
+          </a>
+
+          <a href="https://www.instagram.com/reel/DCrUa4sKn_F/?igsh=ajFpcjVobm51bXVo" target="_blank"
+            rel="noopener noreferrer" class="project-link">
+            <article class="cbm-project-item" data-project data-title="LevelUp Your Drive University Activation"
+              data-image="/images/campaign 02.jpg">
+              <div class="cbm-project-heading">
+                <span>›</span>
+                <h3>LevelUp Your Drive University Activation</h3>
+              </div>
+
+              <p>
+                We turned campuses into high-impact growth channels through interactive
+                activations and digital amplification.
+              </p>
+            </article>
+          </a>
+
+          <a href="https://www.instagram.com/reel/DQ7TC0egrX6/?igsh=MWd4aDVnN3Rpc3poeA%3D%3D" target="_blank"
+            rel="noopener noreferrer" class="project-link">
+            <article class="cbm-project-item" data-project data-title="Ride with purpose campaign"
+              data-image="/images/church.jpg">
+              <div class="cbm-project-heading">
+                <span>›</span>
+                <h3>Ride with purpose campaign</h3>
+              </div>
+
+              <p>
+                We embedded the brand within trusted community environments to drive
+                credibility and reduce adoption barriers.
+              </p>
+            </article>
+          </a>
+
+          <a href="https://www.instagram.com/reel/DVORConDxsN/?igsh=a3Z3bG5xOWw5OXY%3D" target="_blank"
+            rel="noopener noreferrer" class="project-link">
+            <article class="cbm-project-item" data-project data-title="The heart that drives us"
+              data-image="/images/University.jpg">
+              <div class="cbm-project-heading">
+                <span>›</span>
+                <h3>The heart that drives us</h3>
+              </div>
+
+              <p>
+                We focused on real human stories, leveraging divers’ experiences
+                to build emotional connection and brand affinity.
+              </p>
+            </article>
+          </a>
+          <a href="https://www.instagram.com/reel/DV03wMAk4gm/?igsh=MXBjYmg3NjM5MmR1bA%3D%3D" target="_blank"
+            rel="noopener noreferrer" class="project-link">
+            <article class="cbm-project-item" data-project data-title="Vox Pop Series" data-image="/images/street 01.jpg">
+              <div class="cbm-project-heading">
+                <span>›</span>
+                <h3>Vox Pop Series</h3>
+              </div>
+
+              <p>
+                We used real street conversations to create relatable, engaging,
+                and shareable content.
+              </p>
+            </article>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- PROOF SECTION -->
+    <!-- ============================= -->
+    <section class="cbm-proof-section">
+      <div class="cbm-proof-light" id="cbmProofLight"></div>
+
+      <div class="cbm-proof-inner">
+        <h2>What this work proves</h2>
+
+        <p>
+          Brands grow faster when they align with how people actually live.
+          We combine Strategy, Creativity, Cultural understanding &amp; Execution
+          to solve marketing problems with precision.
+        </p>
+
+        <div class="cbm-proof-pills">
+          <div class="cbm-proof-pill">
+            <span></span>
+            <strong>Relevance Drives Engagement</strong>
+          </div>
+
+          <div class="cbm-proof-pill">
+            <span></span>
+            <strong>Culture Drives Connection</strong>
+          </div>
+
+          <div class="cbm-proof-pill">
+            <span></span>
+            <strong>Consistency Drives Growth</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- FOOTER SECTION -->
+    <!-- ============================= -->
+    <footer class="cbm-footer" id="contact">
+      <div class="cbm-footer-cta">
+        <h2>
+          LET'S BUILD<br />
+          TOGETHER
+        </h2>
+
+        <div class="cbm-footer-connector" aria-hidden="true">
+          <span class="cbm-connector-line"></span>
+          <span class="cbm-connector-node node-one"></span>
+          <span class="cbm-connector-node node-two"></span>
+          <span class="cbm-connector-node node-three"></span>
+          <span class="cbm-connector-pulse"></span>
+        </div>
+
+        <a href="mailto:Hello.crossborder@gmail.com" class="cbm-footer-btn">
+          START A PARTNERSHIP
+        </a>
+      </div>
+
+      <div class="cbm-footer-main">
+        <div class="cbm-footer-map"></div>
+
+        <div class="cbm-footer-brand">
+          <div class="cbm-footer-logo">
+            <h3>CrossBorder</h3>
+            <p>MARKETING</p>
+          </div>
+
+          <p class="cbm-footer-text">
+            We accelerate growth for ambitious brands by designing marketing systems
+            that connect culture, strategy, and execution into one clear path to results.
+          </p>
+
+          <a href="mailto:Hello.crossborder@gmail.com" class="cbm-footer-contact">
+            Hello.crossborder@gmail.com
+          </a>
+
+          <a href="tel:+2348099231923" class="cbm-footer-contact">
+            +234 809 923 1923
+          </a>
+        </div>
+
+        <div class="cbm-footer-links">
+          <div class="cbm-footer-link-group">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+
+          <div class="cbm-footer-link-group">
+            <a href="#">LinkedIn</a>
+            <a href="#">Youtube</a>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="portfolio.js"></script>
+  <script src="cbm-mobile-patch.js"></script>
+   <script src="portfolio-cinematic.js"></script>
+</body>
+
+</html>

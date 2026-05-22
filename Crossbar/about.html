@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>About CrossBorder Marketing</title>
+
+  <link rel="stylesheet" href="about.css" />
+  <!-- Shared mobile utilities: hamburger drawer + global mobile fixes -->
+  <link rel="stylesheet" href="mobile-fixes.css" />
+  <!-- About-page specific mobile overrides -->
+  <link rel="stylesheet" href="about-mobile.css" />
+</head>
+
+<body>
+
+  <!-- ========================= -->
+  <!-- MOBILE NAV OVERLAY        -->
+  <!-- ========================= -->
+  <div class="cbm-nav-overlay" id="cbmNavOverlay" aria-hidden="true"></div>
+
+  <!-- ========================= -->
+  <!-- MOBILE NAV DRAWER         -->
+  <!-- ========================= -->
+  <nav class="cbm-mobile-nav" id="cbmMobileNav" aria-label="Mobile navigation">
+    <div class="cbm-mobile-nav-header">
+      <span class="cbm-mobile-logo">CrossBorder</span>
+      <button class="cbm-mobile-nav-close" id="cbmNavClose" aria-label="Close menu">&#x2715;</button>
+    </div>
+
+    <div class="cbm-mobile-nav-links">
+      <a href="about.html" class="active">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="cbm-mobile-nav-cta">
+      <a href="index.html#get-started">
+        Get Started
+        <span>→</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="cbm-about-page">
+    <header class="cbm-about-header">
+      <a href="index.html" class="cbm-logo">
+        <h1>CrossBorder</h1>
+        <p>MARKETING</p>
+      </a>
+
+      <nav class="cbm-nav">
+        <a href="about.html" class="active">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <!-- Desktop CTA — hidden on mobile via about-mobile.css -->
+      <a href="index.html#get-started" class="cbm-btn">
+        Get Started
+        <span>→</span>
+      </a>
+
+      <!-- Hamburger — visible on mobile only -->
+      <button class="cbm-hamburger" id="cbmHamburger" aria-label="Open menu" aria-expanded="false" aria-controls="cbmMobileNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <section class="cbm-about-hero">
+      <div class="cbm-about-image" id="cbmAboutImage"></div>
+    </section>
+
+    <section class="cbm-about-story">
+      <div class="cbm-pattern-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="cbm-story-inner">
+        <p>
+          Growth here is different. It is layered. It is cultural. It is constantly
+          shifting. It requires more than execution. It requires partnership.
+          We are Cross Border Media and Marketing, and we exist for one reason:
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <section class="cbm-story-wall-section">
+    <div class="cbm-story-bg-lines">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="cbm-mission-card">
+      <span class="cbm-mission-dot"></span>
+      <h2>
+        To help ambitious brands grow in markets that don't reward
+        surface-level thinking.
+      </h2>
+    </div>
+
+    <div class="cbm-story-grid">
+      <article class="cbm-story-card" data-story-card>
+        <div class="cbm-story-card-image"
+          style="background-image: url('images/story.jpeg');">
+        </div>
+        <div class="cbm-story-card-overlay"></div>
+        <div class="cbm-story-card-content">
+          <h3>The kind of partner we are</h3>
+          <p>
+            Cross Border is not just a name. It is a point of view. We believe the
+            most meaningful growth happens at intersections betwe...
+          </p>
+          <a href="story.html" class="cbm-story-btn">
+            Read full story
+            <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="cbm-story-card" data-story-card>
+        <div class="cbm-story-card-image"
+          style="background-image: url('images/culture.jpg');">
+        </div>
+        <div class="cbm-story-card-overlay"></div>
+        <div class="cbm-story-card-content">
+          <h3>How we stay relevant</h3>
+          <p>
+            We don't treat culture as an aesthetic layer, we treat it as
+            infrastructure. Because people don't engage with brands that fe...
+          </p>
+          <a href="story.html" class="cbm-story-btn">
+            Read full story
+            <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="cbm-story-card cbm-story-card-featured" data-story-card>
+        <div class="cbm-story-card-image cbm-story-gradient-image"></div>
+        <div class="cbm-story-card-overlay"></div>
+        <div class="cbm-story-card-content">
+          <h3>What it feels like to work with us</h3>
+          <p>
+            Partnership at CBM is active, not passive. We don't wait for perfect
+            briefs. We don't execute blindly. We don't stay on the su...
+          </p>
+          <a href="story.html" class="cbm-story-btn">
+            Read full story
+            <span>↗</span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cbm-values-section">
+    <div class="cbm-values-bg-lines">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="cbm-values-grid">
+      <article class="cbm-value-card">
+        <div class="cbm-value-head">
+          <span></span>
+          <h3>Excellence</h3>
+        </div>
+        <div class="cbm-value-body">
+          <p>Not as an aspiration, but as a baseline. If it's not right, we go again.</p>
+        </div>
+      </article>
+
+      <article class="cbm-value-card">
+        <div class="cbm-value-head">
+          <span></span>
+          <h3>Impact</h3>
+        </div>
+        <div class="cbm-value-body">
+          <p>We don't create for applause. We create to move, to reshape, to improve.</p>
+        </div>
+      </article>
+
+      <article class="cbm-value-card">
+        <div class="cbm-value-head">
+          <span></span>
+          <h3>Shared Growth</h3>
+        </div>
+        <div class="cbm-value-body">
+          <p>Your growth, our growth, the market's growth, it all matters, and it should all be intentional.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cbm-fit-section">
+    <div class="cbm-fit-light" id="cbmFitLight"></div>
+
+    <div class="cbm-fit-inner">
+      <div class="cbm-fit-heading">
+        <span>Partnership fit</span>
+        <h2>Who this works for</h2>
+        <p>We do our best work with brands that:</p>
+      </div>
+
+      <div class="cbm-fit-list">
+        <div class="cbm-fit-item">
+          <span class="cbm-fit-icon">»</span>
+          <p>Are serious about growth</p>
+        </div>
+        <div class="cbm-fit-item">
+          <span class="cbm-fit-icon">»</span>
+          <p>Want a real partner, not just a vendor</p>
+        </div>
+        <div class="cbm-fit-item">
+          <span class="cbm-fit-icon">»</span>
+          <p>Value thinking, not just execution</p>
+        </div>
+        <div class="cbm-fit-item">
+          <span class="cbm-fit-icon">»</span>
+          <p>Understand that relevance cannot be forced</p>
+        </div>
+      </div>
+
+      <p class="cbm-fit-closing">
+        And we are just as intentional about who we don't work with. Because the
+        right partnership makes everything stronger.
+      </p>
+    </div>
+  </section>
+
+  <footer class="cbm-footer" id="contact">
+    <div class="cbm-footer-cta">
+      <h2>
+        LET'S BUILD<br />
+        TOGETHER
+      </h2>
+
+      <div class="cbm-footer-connector" aria-hidden="true">
+        <span class="cbm-connector-line"></span>
+        <span class="cbm-connector-node node-one"></span>
+        <span class="cbm-connector-node node-two"></span>
+        <span class="cbm-connector-node node-three"></span>
+        <span class="cbm-connector-pulse"></span>
+      </div>
+
+      <a href="partnership.html" class="cbm-footer-btn">
+        START A PARTNERSHIP
+      </a>
+    </div>
+
+    <div class="cbm-footer-main">
+      <div class="cbm-footer-map"></div>
+
+      <div class="cbm-footer-brand">
+        <div class="cbm-footer-logo">
+          <h3>CrossBorder</h3>
+          <p>MARKETING</p>
+        </div>
+
+        <p class="cbm-footer-text">
+          We accelerate growth for ambitious brands by designing marketing systems
+          that connect culture, strategy, and execution into one clear path to results.
+        </p>
+
+        <a href="mailto:Hello.crossborder@gmail.com" class="cbm-footer-contact">
+          Hello.crossborder@gmail.com
+        </a>
+
+        <a href="tel:+2348099231923" class="cbm-footer-contact">
+          +234 809 923 1923
+        </a>
+      </div>
+
+      <div class="cbm-footer-links">
+        <div class="cbm-footer-link-group">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="cbm-footer-link-group">
+          <a href="#">LinkedIn</a>
+          <a href="#">Youtube</a>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="about.js"></script>
+  <script src="about-cinematic.js"></script>
+
+  <!-- ========================= -->
+  <!-- HAMBURGER MENU LOGIC      -->
+  <!-- ========================= -->
+  <script>
+  (function () {
+    const hamburger = document.getElementById('cbmHamburger');
+    const mobileNav = document.getElementById('cbmMobileNav');
+    const overlay   = document.getElementById('cbmNavOverlay');
+    const closeBtn  = document.getElementById('cbmNavClose');
+
+    function openMenu() {
+      mobileNav.classList.add('is-open');
+      overlay.classList.add('is-open');
+      hamburger.classList.add('is-open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      mobileNav.classList.remove('is-open');
+      overlay.classList.remove('is-open');
+      hamburger.classList.remove('is-open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    hamburger.addEventListener('click', openMenu);
+    closeBtn.addEventListener('click', closeMenu);
+    overlay.addEventListener('click', closeMenu);
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeMenu();
+    });
+
+    mobileNav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', closeMenu);
+    });
+  })();
+  </script>
+
+</body>
+</html>

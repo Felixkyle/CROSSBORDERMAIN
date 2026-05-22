@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Services | CrossBorder Marketing</title>
+
+    <link rel="stylesheet" href="services.css" />
+    <!-- Shared hamburger drawer styles -->
+    <link rel="stylesheet" href="mobile-fixes.css" />
+    <!-- Services-specific mobile overrides -->
+    <link rel="stylesheet" href="services-mobile.css" />
+</head>
+
+<body>
+
+    <!-- Mobile nav overlay -->
+    <div class="cbm-nav-overlay" id="cbmNavOverlay" aria-hidden="true"></div>
+
+    <!-- Slide-in drawer -->
+    <nav class="cbm-mobile-nav" id="cbmMobileNav" aria-label="Mobile navigation">
+        <div class="cbm-mobile-nav-header">
+            <span class="cbm-mobile-logo">CrossBorder</span>
+            <button class="cbm-mobile-nav-close" id="cbmNavClose" aria-label="Close menu">&#x2715;</button>
+        </div>
+
+        <div class="cbm-mobile-nav-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html" class="active">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="cbm-mobile-nav-cta">
+            <a href="index.html#get-started">
+                Get Started
+                <span>→</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="cbm-services-page">
+
+        <!-- SERVICES HERO -->
+        <section class="cbm-services-hero">
+            <video class="cbm-services-video" autoplay muted loop playsinline controls>
+                <source src="videos/highlight.mp4" type="video/mp4">
+            </video>
+
+            <div class="cbm-video-fallback"></div>
+            <div class="cbm-services-overlay"></div>
+
+            <header class="cbm-services-header">
+                <a href="index.html" class="cbm-logo">
+                    <h1>CrossBorder</h1>
+                    <p>MARKETING</p>
+                </a>
+
+                <nav class="cbm-nav">
+                    <a href="about.html">About Us</a>
+                    <a href="services.html" class="active">Services</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="contact.html">Contact Us</a>
+                </nav>
+
+                <!-- Desktop CTA — hidden on mobile -->
+                <a href="index.html#get-started" class="cbm-btn">
+                    Get Started
+                    <span>→</span>
+                </a>
+
+                <!-- Hamburger — mobile only -->
+                <button class="cbm-hamburger" id="cbmHamburger" aria-label="Open menu" aria-expanded="false" aria-controls="cbmMobileNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </header>
+
+            <div class="cbm-services-hero-content">
+                <div class="cbm-services-copy">
+                    <span class="cbm-kicker">Services</span>
+                    <h2>What we can build together</h2>
+                    <p>
+                        Every service connects. Every move has a purpose.
+                        Everything is built to drive growth.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GROWTH SYSTEM STACK -->
+        <section class="cbm-growth-system" id="service-details">
+            <canvas id="cbmGrowthBlueprint"></canvas>
+            <div class="cbm-growth-light" id="cbmGrowthLight"></div>
+
+            <div class="cbm-system-orb" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="cbm-growth-header">
+                <h2>Your Growth, Designed As One System</h2>
+                <p>
+                    We step into your business where it matters most and build across strategy,
+                    execution, and optimization as one connected structure. No silos. No
+                    disconnect. Just work that aligns and performs.
+                </p>
+            </div>
+
+            <div class="cbm-growth-list">
+                <article class="cbm-growth-row" data-growth-row>
+                    <div class="cbm-growth-title">
+                        <span>1</span>
+                        <h3>Brand Strategy</h3>
+                    </div>
+                    <div class="cbm-growth-copy">
+                        <h4>We lock in together</h4>
+                        <p>Before anything moves, we get clear on what matters. Where you play, who you matter to, and why you win. Because when this is right, everything else compounds.</p>
+                    </div>
+                </article>
+
+                <article class="cbm-growth-row" data-growth-row>
+                    <div class="cbm-growth-title">
+                        <span>2</span>
+                        <h3>Campaign Development</h3>
+                    </div>
+                    <div class="cbm-growth-copy">
+                        <h4>Campaigns that move more than metrics</h4>
+                        <p>We don't chase visibility for its own sake. We build ideas that shift perception, drive action, and stay with people long after they've seen them.</p>
+                    </div>
+                </article>
+
+                <article class="cbm-growth-row" data-growth-row>
+                    <div class="cbm-growth-title">
+                        <span>3</span>
+                        <h3>Content Production</h3>
+                    </div>
+                    <div class="cbm-growth-copy">
+                        <h4>Stories that carry your brand further</h4>
+                        <p>We create content that feels real enough to connect and strong enough to scale across platforms and audiences. The goal is always the same: make people care, then keep them engaged.</p>
+                    </div>
+                </article>
+
+                <article class="cbm-growth-row" data-growth-row>
+                    <div class="cbm-growth-title">
+                        <span>4</span>
+                        <h3>Digital Marketing</h3>
+                    </div>
+                    <div class="cbm-growth-copy">
+                        <h4>Growth we build and refine daily</h4>
+                        <p>Digital isn't a channel we activate and leave. It's a system we continuously test, learn from, and optimize so your growth doesn't spike and drop, it compounds.</p>
+                    </div>
+                </article>
+
+                <article class="cbm-growth-row" data-growth-row>
+                    <div class="cbm-growth-title">
+                        <span>5</span>
+                        <h3>Market Intelligence</h3>
+                    </div>
+                    <div class="cbm-growth-copy">
+                        <h4>Decisions backed by real understanding</h4>
+                        <p>We don't rely on assumptions. We immerse ourselves in your market, your audience, and your category so every move is grounded in reality.</p>
+                    </div>
+                </article>
+
+                <article class="cbm-growth-row" data-growth-row>
+                    <div class="cbm-growth-title">
+                        <span>6</span>
+                        <h3>Global Mindset</h3>
+                    </div>
+                    <div class="cbm-growth-copy">
+                        <h4>Built for here, ready for anywhere</h4>
+                        <p>We combine deep local insight with global thinking so your brand doesn't just show up well in one market, it holds its own anywhere it goes.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="cbm-footer" id="contact">
+            <div class="cbm-footer-cta">
+                <h2>
+                    LET'S BUILD<br />
+                    TOGETHER
+                </h2>
+
+                <div class="cbm-footer-connector" aria-hidden="true">
+                    <span class="cbm-connector-line"></span>
+                    <span class="cbm-connector-node node-one"></span>
+                    <span class="cbm-connector-node node-two"></span>
+                    <span class="cbm-connector-node node-three"></span>
+                    <span class="cbm-connector-pulse"></span>
+                </div>
+
+                <a href="partnership.html" class="cbm-footer-btn">
+                    START A PARTNERSHIP
+                </a>
+            </div>
+
+            <div class="cbm-footer-main">
+                <div class="cbm-footer-map"></div>
+
+                <div class="cbm-footer-brand">
+                    <div class="cbm-footer-logo">
+                        <h3>CrossBorder</h3>
+                        <p>MARKETING</p>
+                    </div>
+
+                    <p class="cbm-footer-text">
+                        We accelerate growth for ambitious brands by designing marketing systems
+                        that connect culture, strategy, and execution into one clear path to results.
+                    </p>
+
+                    <a href="mailto:Hello.crossborder@gmail.com" class="cbm-footer-contact">
+                        Hello.crossborder@gmail.com
+                    </a>
+
+                    <a href="tel:+2348099231923" class="cbm-footer-contact">
+                        +234 809 923 1923
+                    </a>
+                </div>
+
+                <div class="cbm-footer-links">
+                    <div class="cbm-footer-link-group">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="portfolio.html">Portfolio</a>
+                        <a href="contact.html">Contact Us</a>
+                    </div>
+
+                    <div class="cbm-footer-link-group">
+                        <a href="#">LinkedIn</a>
+                        <a href="#">Youtube</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="services.js"></script>
+    <script src="services-cinematic.js"></script>
+
+    <!-- Hamburger logic -->
+    <script>
+    (function () {
+        const hamburger = document.getElementById('cbmHamburger');
+        const mobileNav = document.getElementById('cbmMobileNav');
+        const overlay   = document.getElementById('cbmNavOverlay');
+        const closeBtn  = document.getElementById('cbmNavClose');
+
+        function openMenu() {
+            mobileNav.classList.add('is-open');
+            overlay.classList.add('is-open');
+            hamburger.classList.add('is-open');
+            hamburger.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMenu() {
+            mobileNav.classList.remove('is-open');
+            overlay.classList.remove('is-open');
+            hamburger.classList.remove('is-open');
+            hamburger.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+
+        hamburger.addEventListener('click', openMenu);
+        closeBtn.addEventListener('click', closeMenu);
+        overlay.addEventListener('click', closeMenu);
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') closeMenu();
+        });
+
+        mobileNav.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', closeMenu);
+        });
+    })();
+    </script>
+
+</body>
+</html>
